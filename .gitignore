@@ -1,0 +1,8 @@
+# ROS2 generated folders
+build/
+install/
+log/
+
+# Python
+*.pyc
+__pycache__/
